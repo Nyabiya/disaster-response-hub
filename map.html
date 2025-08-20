@@ -5,8 +5,18 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Map</title>
     <link rel="stylesheet" href="style.css" />
-    <link rel="stylesheet" href="http://unpkg.com/leaflet@1.9.4/dist/leaflet.css"/>
+    <link
+     rel="stylesheet"
+     href="http://unpkg.com/leaflet@1.9.4/dist/leaflet.css"
+/>
     <script src="http://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+    <style>
+       /* Make  map responsive */
+       #map{
+        height: 70vh; /*70% of viewport height*/
+        width: 100%;
+       }
+    </style>
 </head>
 <body>
 <header>
@@ -22,17 +32,30 @@
         <ul>
     </nav>
 </header>
+
 <section>
     <h2>Disaster Response Map</h2>
-    <div id="map" style="height: 400pax;"></div>
+    <div id="map"></div>
 </section>
+
 <script>
-    var map = L.map('map'),setView([-1.2921, 36.8219], 10);
+    // Initiative map centered on Kenya 
+    var map = L.map('map').setView([-0.0236, 37.9062], 6);
+
+    // Add OpenStreetMap tiles
     L.tilelayer('https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png', {
         attribution: '&copy; OpenStreetMap contributors'
     }).addTo(map);
-    L.marker([-1.2921, 36.8219]).bindPopup('Emergency Center - Nairobi').openPopup();
+
+    // Example marker in Nairobi
+    L.marker([-1.2921, 36.8219])
+     .addTo(map)
+     .bindPopup('Emergency Center - Nairobi')
+     .openPopup();
 </script>
-<footer><p>Scopy; 2025 Disaster Response Hub</p></footer>
+
+<footer>
+  <p>&copy; 2025 Disaster Response Hub | Empowering Communities, Saving Lives</p>
+</footer>
 </body>
 </html>

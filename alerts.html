@@ -1,32 +1,79 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Alerts</title>
-    <link rel="stylesheet" href="style.css">
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Alerts - Disaster Response Hub</title>
+  <link rel="stylesheet" href="style.css"/>
 </head>
 <body>
 <header>
-    <h1>Disaster Response Hub</h1>
-    <nav>
-        <ul>
-            <li><a href="index.html">Home</a></li>
-            <li><a href="alerts.html">Alerts</a></li>
-            <li><a href="map.html">Map</a><li>
-            <li><a href="resources.html">Resources</a><li>
-            <li><a href="contacts.html">Contacts</a><li>
-            <li><a href="volunteer.html">Volunteer</a><li>
-        </ul>
-    </nav>
+  <h1>Disaster Response Hub</h1>
+  <nav>
+    <ul>
+      <li><a href="index.html">Home</a></li>
+      <li><a href="alerts.html" class="active">Alerts</a></li>
+      <li><a href="map.html">Map</a></li>
+      <li><a href="resources.html">Resources</a></li>
+      <li><a href="contacts.html">Contacts</a></li>
+      <li><a href="volunteer.html">Volunteer</a></li>
+    </ul>
+  </nav>
 </header>
-<section>
+
+<main>
+  <section>
     <h2>Latest Alerts</h2>
+    <p>Updates from across Kenya.</p>
+  </section>
+
+  <!-- Kenya Red Cross -->
+  <section class="alerts red-cross">
+    <h2>Kenya Red Cross</h2>
     <div class="card">
-        <h3> Flood Warning - Kajiado</h3>
-        <p>Evacuate low lying areas. Avoid crossing rivers.</p>
+      <Flood Alert>
+      <h3>Flood Warning – Kajiado</h3>
+      <p>Our teams advise residents in low-lying areas to move to safer ground. Please avoid attempting to cross flooded roads and rivers.</p>
     </div>
-</section>
-<footer><p>Scopy; 2025 Disaster Response Hub</p></footer>
+    <div class="card">
+      <Fire Alert>
+      <h3>Fire Outbreak – Nairobi</h3>
+      <p>A fire has broken out in the Industrial Area. Emergency crews are on site. Kindly keep away from the affected zone to stay safe.</p>
+    </div>
+  </section>
+
+  <!-- Government of Kenya -->
+  <section class="alerts government">
+    <h2>Government of Kenya</h2>
+    <div class="card">
+      <Storm Alert>
+      <h3>Severe Storm – Mombasa</h3>
+      <p>Strong winds and heavy rainfall are expected this evening. We encourage residents to secure their homes and avoid unnecessary travel.</p>
+    </div>
+    <div class="card">
+      <Road Closure>
+      <h3>Road Closure – Nakuru</h3>
+      <p>Landslides have blocked parts of the A104 highway. Alternative routes have been opened, and drivers are asked to follow traffic diversions.</p>
+    </div>
+  </section>
+
+  <!-- Hospitals -->
+  <section class="alerts hospitals">
+    <h2>Hospitals & Health Facilities</h2>
+    <div class="card">
+      <alt=Health Alert>
+      <h3>Cholera Alert – Kisumu</h3>
+      <p>Hospitals are reporting an increase in cholera cases. Residents are advised to boil drinking water and seek medical care immediately if unwell.</p>
+    </div>
+    <div class="card">
+      <h3>Vaccination Campaign – Eldoret</h3>
+      <p>Moi Teaching and Referral Hospital is offering free polio vaccinations this week. Families are encouraged to bring children under five.</p>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <p>&copy; 2025 Disaster Response Hub | Empowering Communities, Saving Lives</p>
+</footer>
 </body>
 </html>
